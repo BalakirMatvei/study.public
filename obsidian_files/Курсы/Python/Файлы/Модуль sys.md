@@ -8,4 +8,8 @@ sys.path #список путей(папок), где python ищет подкл
 sys.platform #определяет текущую платформу(win32, linux, darvin(macos))
 
 sys.version #возвращает текущую версию python
+
+sys.executable #возвращает путь к интерпритатору python
+
+sys.modules #возвращает словарь импортированных модулей
 ```
